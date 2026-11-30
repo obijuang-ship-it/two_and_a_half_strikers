@@ -17,19 +17,19 @@
       },
       {
         "label": "Aéreo ganado",
-        "val": 44
+        "val": 50
       },
       {
         "label": "Acc. defensivas",
-        "val": 42
+        "val": 44
       },
       {
         "label": "Disparos",
-        "val": 89
+        "val": 92
       },
       {
         "label": "Toques",
-        "val": 83
+        "val": 86
       }
     ]
   },
@@ -43,7 +43,7 @@
     "radar": [
       {
         "label": "Goles",
-        "val": 96
+        "val": 100
       },
       {
         "label": "Oport. creadas",
@@ -55,15 +55,15 @@
       },
       {
         "label": "Acc. defensivas",
-        "val": 50
+        "val": 61
       },
       {
         "label": "Disparos",
-        "val": 89
+        "val": 93
       },
       {
         "label": "Toques",
-        "val": 80
+        "val": 85
       }
     ]
   },
@@ -89,7 +89,7 @@
       },
       {
         "label": "Acc. defensivas",
-        "val": 22
+        "val": 24
       },
       {
         "label": "Disparos",
@@ -102,6 +102,6 @@
     ]
   },
   {
-    "updated": "2026-11-29T16:51:33Z"
+    "updated": "2026-11-30T21:05:22Z"
   }
 ]
