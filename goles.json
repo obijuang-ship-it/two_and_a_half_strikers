@@ -17,7 +17,7 @@
       },
       {
         "label": "Aéreo ganado",
-        "val": 50
+        "val": 47
       },
       {
         "label": "Acc. defensivas",
@@ -63,7 +63,7 @@
       },
       {
         "label": "Toques",
-        "val": 85
+        "val": 83
       }
     ]
   },
@@ -102,6 +102,6 @@
     ]
   },
   {
-    "updated": "2026-11-30T21:05:22Z"
+    "updated": "2026-12-02T05:37:20Z"
   }
 ]
