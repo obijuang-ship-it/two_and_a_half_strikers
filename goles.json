@@ -13,15 +13,15 @@
       },
       {
         "label": "Oport. creadas",
-        "val": 53
+        "val": 50
       },
       {
         "label": "Aéreo ganado",
-        "val": 53
+        "val": 50
       },
       {
         "label": "Acc. defensivas",
-        "val": 53
+        "val": 50
       },
       {
         "label": "Disparos",
@@ -51,11 +51,11 @@
       },
       {
         "label": "Aéreo ganado",
-        "val": 48
+        "val": 54
       },
       {
         "label": "Acc. defensivas",
-        "val": 56
+        "val": 52
       },
       {
         "label": "Disparos",
@@ -63,7 +63,7 @@
       },
       {
         "label": "Toques",
-        "val": 85
+        "val": 81
       }
     ]
   },
@@ -89,7 +89,7 @@
       },
       {
         "label": "Acc. defensivas",
-        "val": 19
+        "val": 24
       },
       {
         "label": "Disparos",
@@ -102,6 +102,6 @@
     ]
   },
   {
-    "updated": "2026-12-06T16:56:10Z"
+    "updated": "2026-12-07T21:38:43Z"
   }
 ]
