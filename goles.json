@@ -9,23 +9,23 @@
     "radar": [
       {
         "label": "Goles",
-        "val": 95
+        "val": 94
       },
       {
         "label": "Oport. creadas",
-        "val": 49
+        "val": 47
       },
       {
         "label": "Aéreo ganado",
-        "val": 41
+        "val": 42
       },
       {
         "label": "Acc. defensivas",
-        "val": 49
+        "val": 47
       },
       {
         "label": "Disparos",
-        "val": 95
+        "val": 94
       },
       {
         "label": "Toques",
@@ -102,6 +102,6 @@
     ]
   },
   {
-    "updated": "2026-12-26T14:48:20Z"
+    "updated": "2026-12-27T15:13:57Z"
   }
 ]
